@@ -1,6 +1,6 @@
 # 國際貿易資源精選
 
-[English](README.md) · **繁體中文**
+[English](README.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Français](README.fr.md) · **繁體中文**
 
 給製造商、貿易商和出口業務的實用資源。從選市場、找買家，到核對報價、訂單與出貨文件，按工作順序整理。
 

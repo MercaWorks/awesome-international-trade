@@ -1,6 +1,6 @@
 # Contributing · 貢獻指南
 
-Open an issue to suggest a resource or flag a correction. For a pull request, put the same link in the corresponding section of both the [English](README.md) and [繁體中文](README.zh-TW.md) lists. If you can write in only one language, an issue is welcome.
+Open an issue in any language to suggest a resource or flag a correction. For a pull request, use the same link in the corresponding section of each [edition](README.md). If you can only translate part of an entry, mention which editions still need work.
 
 ## What makes a useful entry
 
@@ -13,7 +13,7 @@ Before submitting, open the destination, check for duplicate links and preview t
 
 ## 如何推薦或修正
 
-歡迎用中文或英文開 issue，簡述資源適合誰、能解決哪個出口作業問題，以及現有清單缺少的內容。若直接提交 pull request，請在兩種語言的對應段落加入相同連結。
+歡迎用任何語言開 issue，簡述資源適合誰、能解決哪個出口作業問題，以及現有清單缺少的內容。若直接提交 pull request，請在各語言版本的對應段落加入相同連結。若只能完成部分翻譯，請註明還有哪些版本需要協助。
 
 - 優先連到資料發布機關、展覽主辦單位或原始專案，避免過期的報名頁。
 - 註明會影響判斷的地區、資料年度、樣本範圍、登入或付費限制。若與推薦項目有關係，請一併說明。

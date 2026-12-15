@@ -1,6 +1,6 @@
 # Awesome International Trade
 
-**English** · [繁體中文](README.zh-TW.md)
+**English** · [Español](README.es.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Français](README.fr.md) · [繁體中文](README.zh-TW.md)
 
 A field guide for manufacturers, trading companies and exporters. Find a market, meet buyers and carry an order from the first quote to the final shipment.
 
